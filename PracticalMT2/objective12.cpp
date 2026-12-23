@@ -12,10 +12,10 @@ class Complex{
             cout << real << " + " << imag << "i" << endl;
         }
         Complex operator+(Complex c){
-            return Complex(real + c.real, imag + c.imag);
+            return Complex(real + c.real, imag + c.imag); //binary operator overloading
         }
         Complex operator-(){
-            return Complex(-real, -imag);
+            return Complex(-real, -imag); //unary operator overloading
         }
 };
 int main(){
